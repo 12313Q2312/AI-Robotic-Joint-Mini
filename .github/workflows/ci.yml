@@ -42,7 +42,7 @@ jobs:
       - name: Knee stair L1 metrics reproduction
         run: python scripts/run_knee_stair_l1_metrics.py --check --raw-dir "$RUNNER_TEMP/knee-stair-l1-raw"
       - name: Upload knee stair raw metrics
-        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0 Node.js 24
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v6.0.0 Node.js 24
         with:
           name: knee-stair-l2-metrics-raw
           path: ${{ runner.temp }}/knee-stair-l1-raw/metrics_raw.json
@@ -153,7 +153,7 @@ jobs:
           fi
       - name: Upload Webots integration evidence (even if failed)
         if: always()
-        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: rj-int-01-webots-evidence
           path: |
